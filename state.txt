@@ -1,0 +1,6 @@
+Distance: 5.01 km
+Time: 42:48
+Avg Pace: 8:32 /km
+Total Ascent: 3 m
+Calories: 316
+
